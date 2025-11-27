@@ -1,0 +1,11 @@
+package model;
+
+import model.enums.Role;
+
+public class Admin extends User {
+
+    public Admin(int id , String username , String email , String password ){
+
+        super(id, username, email, password, Role.ADMIN);
+    }    
+}
